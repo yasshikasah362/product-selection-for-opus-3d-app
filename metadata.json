@@ -1,0 +1,5 @@
+{
+  "name": "Product Curation Showcase",
+  "description": "An interactive web application that allows users to select from a variety of products and receive a fun, AI-generated analysis of their choices based on their curation.",
+  "requestFramePermissions": []
+}
